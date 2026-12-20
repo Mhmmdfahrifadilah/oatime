@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_home" android:icon="@drawable/ic_home" android:title="Beranda" />
+    <item android:id="@+id/nav_schedule" android:icon="@drawable/ic_alarm" android:title="Jadwal" />
+    <item android:id="@+id/nav_symptom" android:icon="@drawable/ic_chat" android:title="Konsultasi" />
+    <item android:id="@+id/nav_history" android:icon="@drawable/ic_history" android:title="Riwayat" />
+</menu>

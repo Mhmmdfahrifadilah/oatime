@@ -1,0 +1,206 @@
+[
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\drawable_ic_person.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\drawable\\ic_person.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\drawable_bg_circle_teal.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\drawable\\bg_circle_teal.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\layout_activity_profile.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\layout\\activity_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\raw_oatimeaudio.wav.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\raw\\oatimeaudio.wav"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\drawable_ic_notif.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\drawable\\ic_notif.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\drawable_bg_circle_white.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\drawable\\bg_circle_white.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\layout_item_chip.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\layout\\item_chip.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\layout_fragment_dashboard.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\layout\\fragment_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\drawable_ic_delete.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\drawable\\ic_delete.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\layout-sw600dp_activity_main.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\layout-sw600dp\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\drawable_bg_search.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\drawable\\bg_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\raw_oatime_chime.wav.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\raw\\oatime_chime.wav"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\layout_fragment_history.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\layout\\fragment_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\drawable_bg_badge_warn.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\drawable\\bg_badge_warn.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\drawable_ic_pill.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\drawable\\ic_pill.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\anim_slide_out_right.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\anim\\slide_out_right.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\drawable_bg_hero.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\drawable\\bg_hero.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\drawable_bg_badge_danger.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\drawable\\bg_badge_danger.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\drawable_ic_add.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\drawable\\ic_add.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\drawable_bg_circle_soft.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\drawable\\bg_circle_soft.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\anim_slide_out_left.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\anim\\slide_out_left.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\drawable_ic_calendar.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\drawable\\ic_calendar.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\layout-sw600dp_fragment_dashboard.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\layout-sw600dp\\fragment_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\drawable_ic_logout.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\drawable\\ic_logout.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\anim_slide_in_left.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\anim\\slide_in_left.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\drawable_ic_chat.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\drawable\\ic_chat.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\drawable_ic_alarm_white.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\drawable\\ic_alarm_white.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\layout_activity_setup.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\layout\\activity_setup.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\layout_layout_topbar.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\layout\\layout_topbar.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\layout_fragment_schedule.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\layout\\fragment_schedule.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\drawable_ic_edit.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\drawable\\ic_edit.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\layout_item_schedule.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\layout\\item_schedule.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\layout_dialog_schedule.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\layout\\dialog_schedule.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\drawable_ic_launcher.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\drawable\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\drawable_bg_badge_neutral.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\drawable\\bg_badge_neutral.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\drawable_ic_back.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\drawable\\ic_back.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\layout_activity_complaint.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\layout\\activity_complaint.xml"
+    },
+    {
+        "merged": "com.oatime.app-merged_res-35:/layout_dialog_code.xml.flat",
+        "source": "com.oatime.app-main-37:/layout/dialog_code.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\anim_slide_in_right.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\anim\\slide_in_right.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\drawable_ic_history.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\drawable\\ic_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\layout_dialog_prescription.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\layout\\dialog_prescription.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\layout_fragment_symptom.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\layout\\fragment_symptom.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\drawable_bg_badge_ok.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\drawable\\bg_badge_ok.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\layout_item_row.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\layout\\item_row.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\drawable_bg_hero_chip.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\drawable\\bg_hero_chip.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\drawable_ic_alarm.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\drawable\\ic_alarm.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\drawable_ic_home.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\drawable\\ic_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\menu_bottom_nav.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\menu\\bottom_nav.xml"
+    },
+    {
+        "merged": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-merged_res-35:\\layout_item_dose.xml.flat",
+        "source": "C:\\Users\\fahrifadilah\\.gradle\\daemon\\8.2\\com.oatime.app-main-37:\\layout\\item_dose.xml"
+    }
+]

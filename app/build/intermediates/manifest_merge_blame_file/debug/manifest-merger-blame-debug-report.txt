@@ -1,0 +1,198 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.oatime.app"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:4:5-67
+11-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:4:22-64
+12    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+12-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:5:5-77
+12-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:5:22-74
+13    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+13-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:6:5-79
+13-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:6:22-76
+14    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+14-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:7:5-81
+14-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:7:22-78
+15
+16    <permission
+16-->[androidx.core:core:1.9.0] C:\Users\fahrifadilah\.gradle\caches\transforms-3\a309491863f1cad1388d82071cb60f8c\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+17        android:name="com.oatime.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+17-->[androidx.core:core:1.9.0] C:\Users\fahrifadilah\.gradle\caches\transforms-3\a309491863f1cad1388d82071cb60f8c\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+18        android:protectionLevel="signature" />
+18-->[androidx.core:core:1.9.0] C:\Users\fahrifadilah\.gradle\caches\transforms-3\a309491863f1cad1388d82071cb60f8c\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+19
+20    <uses-permission android:name="com.oatime.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+20-->[androidx.core:core:1.9.0] C:\Users\fahrifadilah\.gradle\caches\transforms-3\a309491863f1cad1388d82071cb60f8c\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+20-->[androidx.core:core:1.9.0] C:\Users\fahrifadilah\.gradle\caches\transforms-3\a309491863f1cad1388d82071cb60f8c\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+21
+22    <application
+22-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:9:5-37:19
+23        android:name="com.oatime.app.OATimeApp"
+23-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:10:9-34
+24        android:allowBackup="true"
+24-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:11:9-35
+25        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+25-->[androidx.core:core:1.9.0] C:\Users\fahrifadilah\.gradle\caches\transforms-3\a309491863f1cad1388d82071cb60f8c\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+26        android:debuggable="true"
+27        android:extractNativeLibs="false"
+28        android:icon="@drawable/ic_launcher"
+28-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:12:9-45
+29        android:label="@string/app_name"
+29-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:13:9-41
+30        android:supportsRtl="true"
+30-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:14:9-35
+31        android:testOnly="true"
+32        android:theme="@style/Theme.OATime" >
+32-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:15:9-44
+33        <activity
+33-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:17:9-25:20
+34            android:name="com.oatime.app.LoginActivity"
+34-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:18:13-42
+35            android:exported="true"
+35-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:19:13-36
+36            android:windowSoftInputMode="adjustResize" >
+36-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:20:13-55
+37            <intent-filter>
+37-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:21:13-24:29
+38                <action android:name="android.intent.action.MAIN" />
+38-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:22:17-69
+38-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:22:25-66
+39
+40                <category android:name="android.intent.category.LAUNCHER" />
+40-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:23:17-77
+40-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:23:27-74
+41            </intent-filter>
+42        </activity>
+43        <activity
+43-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:26:9-119
+44            android:name="com.oatime.app.SetupActivity"
+44-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:26:19-48
+45            android:exported="false"
+45-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:26:49-73
+46            android:windowSoftInputMode="adjustResize" />
+46-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:26:74-116
+47        <activity
+47-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:27:9-75
+48            android:name="com.oatime.app.MainActivity"
+48-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:27:19-47
+49            android:exported="false" />
+49-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:27:48-72
+50        <activity
+50-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:28:9-123
+51            android:name="com.oatime.app.ComplaintActivity"
+51-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:28:19-52
+52            android:exported="false"
+52-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:28:53-77
+53            android:windowSoftInputMode="adjustResize" />
+53-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:28:78-120
+54        <activity
+54-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:29:9-78
+55            android:name="com.oatime.app.ProfileActivity"
+55-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:29:19-50
+56            android:exported="false" />
+56-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:29:51-75
+57
+58        <receiver
+58-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:31:9-76
+59            android:name="com.oatime.app.AlarmReceiver"
+59-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:31:19-48
+60            android:exported="false" />
+60-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:31:49-73
+61        <receiver
+61-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:32:9-36:20
+62            android:name="com.oatime.app.BootReceiver"
+62-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:32:19-47
+63            android:exported="true" >
+63-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:32:48-71
+64            <intent-filter>
+64-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:33:13-35:29
+65                <action android:name="android.intent.action.BOOT_COMPLETED" />
+65-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:34:17-79
+65-->C:\Users\fahrifadilah\Downloads\OATime (2)\OATime\app\src\main\AndroidManifest.xml:34:25-76
+66            </intent-filter>
+67        </receiver>
+68
+69        <service
+69-->[androidx.room:room-runtime:2.6.1] C:\Users\fahrifadilah\.gradle\caches\transforms-3\9716662f560bce94e1c5b96aa83d6e7b\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+70            android:name="androidx.room.MultiInstanceInvalidationService"
+70-->[androidx.room:room-runtime:2.6.1] C:\Users\fahrifadilah\.gradle\caches\transforms-3\9716662f560bce94e1c5b96aa83d6e7b\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+71            android:directBootAware="true"
+71-->[androidx.room:room-runtime:2.6.1] C:\Users\fahrifadilah\.gradle\caches\transforms-3\9716662f560bce94e1c5b96aa83d6e7b\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+72            android:exported="false" />
+72-->[androidx.room:room-runtime:2.6.1] C:\Users\fahrifadilah\.gradle\caches\transforms-3\9716662f560bce94e1c5b96aa83d6e7b\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+73
+74        <provider
+74-->[androidx.emoji2:emoji2:1.2.0] C:\Users\fahrifadilah\.gradle\caches\transforms-3\70145bbbde0c2efc56f871bf5a5b1060\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+75            android:name="androidx.startup.InitializationProvider"
+75-->[androidx.emoji2:emoji2:1.2.0] C:\Users\fahrifadilah\.gradle\caches\transforms-3\70145bbbde0c2efc56f871bf5a5b1060\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+76            android:authorities="com.oatime.app.androidx-startup"
+76-->[androidx.emoji2:emoji2:1.2.0] C:\Users\fahrifadilah\.gradle\caches\transforms-3\70145bbbde0c2efc56f871bf5a5b1060\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+77            android:exported="false" >
+77-->[androidx.emoji2:emoji2:1.2.0] C:\Users\fahrifadilah\.gradle\caches\transforms-3\70145bbbde0c2efc56f871bf5a5b1060\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+78            <meta-data
+78-->[androidx.emoji2:emoji2:1.2.0] C:\Users\fahrifadilah\.gradle\caches\transforms-3\70145bbbde0c2efc56f871bf5a5b1060\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+79                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+79-->[androidx.emoji2:emoji2:1.2.0] C:\Users\fahrifadilah\.gradle\caches\transforms-3\70145bbbde0c2efc56f871bf5a5b1060\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+80                android:value="androidx.startup" />
+80-->[androidx.emoji2:emoji2:1.2.0] C:\Users\fahrifadilah\.gradle\caches\transforms-3\70145bbbde0c2efc56f871bf5a5b1060\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+81            <meta-data
+81-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\fahrifadilah\.gradle\caches\transforms-3\8c09915ed6a0dc01715a9483156714de\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+82                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+82-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\fahrifadilah\.gradle\caches\transforms-3\8c09915ed6a0dc01715a9483156714de\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+83                android:value="androidx.startup" />
+83-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\fahrifadilah\.gradle\caches\transforms-3\8c09915ed6a0dc01715a9483156714de\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+84            <meta-data
+84-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fahrifadilah\.gradle\caches\transforms-3\0e99719c1721f1142b26db9093362a76\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+85                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+85-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fahrifadilah\.gradle\caches\transforms-3\0e99719c1721f1142b26db9093362a76\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+86                android:value="androidx.startup" />
+86-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fahrifadilah\.gradle\caches\transforms-3\0e99719c1721f1142b26db9093362a76\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+87        </provider>
+88
+89        <receiver
+89-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fahrifadilah\.gradle\caches\transforms-3\0e99719c1721f1142b26db9093362a76\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+90            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+90-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fahrifadilah\.gradle\caches\transforms-3\0e99719c1721f1142b26db9093362a76\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+91            android:directBootAware="false"
+91-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fahrifadilah\.gradle\caches\transforms-3\0e99719c1721f1142b26db9093362a76\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+92            android:enabled="true"
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fahrifadilah\.gradle\caches\transforms-3\0e99719c1721f1142b26db9093362a76\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+93            android:exported="true"
+93-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fahrifadilah\.gradle\caches\transforms-3\0e99719c1721f1142b26db9093362a76\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+94            android:permission="android.permission.DUMP" >
+94-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fahrifadilah\.gradle\caches\transforms-3\0e99719c1721f1142b26db9093362a76\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+95            <intent-filter>
+95-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fahrifadilah\.gradle\caches\transforms-3\0e99719c1721f1142b26db9093362a76\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+96                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+96-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fahrifadilah\.gradle\caches\transforms-3\0e99719c1721f1142b26db9093362a76\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+96-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fahrifadilah\.gradle\caches\transforms-3\0e99719c1721f1142b26db9093362a76\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+97            </intent-filter>
+98            <intent-filter>
+98-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fahrifadilah\.gradle\caches\transforms-3\0e99719c1721f1142b26db9093362a76\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+99                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+99-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fahrifadilah\.gradle\caches\transforms-3\0e99719c1721f1142b26db9093362a76\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+99-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fahrifadilah\.gradle\caches\transforms-3\0e99719c1721f1142b26db9093362a76\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+100            </intent-filter>
+101            <intent-filter>
+101-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fahrifadilah\.gradle\caches\transforms-3\0e99719c1721f1142b26db9093362a76\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+102                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+102-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fahrifadilah\.gradle\caches\transforms-3\0e99719c1721f1142b26db9093362a76\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+102-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fahrifadilah\.gradle\caches\transforms-3\0e99719c1721f1142b26db9093362a76\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+103            </intent-filter>
+104            <intent-filter>
+104-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fahrifadilah\.gradle\caches\transforms-3\0e99719c1721f1142b26db9093362a76\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+105                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+105-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fahrifadilah\.gradle\caches\transforms-3\0e99719c1721f1142b26db9093362a76\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+105-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fahrifadilah\.gradle\caches\transforms-3\0e99719c1721f1142b26db9093362a76\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+106            </intent-filter>
+107        </receiver>
+108    </application>
+109
+110</manifest>

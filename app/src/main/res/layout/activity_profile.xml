@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oatime.app.MaxWidthLinearLayout app:contentMaxWidth="560dp" android:layout_gravity="center_horizontal" xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <include layout="@layout/layout_topbar" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingHorizontal="20dp"
+            android:paddingBottom="24dp">
+
+            <TextView
+                android:id="@+id/tvInitial"
+                android:layout_width="88dp"
+                android:layout_height="88dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_circle_teal"
+                android:gravity="center"
+                android:textColor="@color/white"
+                android:textSize="36sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvName"
+                style="@style/Txt.H2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:textSize="22sp" />
+
+            <TextView
+                android:id="@+id/tvEmail"
+                style="@style/Txt.Muted"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Card.Soft"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp">
+
+                <TextView
+                    android:id="@+id/tvInfo"
+                    style="@style/Txt.Body"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:lineSpacingExtra="8dp"
+                    android:padding="18dp" />
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView
+                android:id="@+id/tvSync"
+                style="@style/Txt.Muted"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:gravity="center" />
+
+            <Button
+                android:id="@+id/btnSync"
+                style="@style/Btn.Outline"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Sinkronkan Sekarang" />
+
+            <Button
+                android:id="@+id/btnEdit"
+                style="@style/Btn.Primary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Ubah Data Pengobatan" />
+
+            <Button
+                android:id="@+id/btnTest"
+                style="@style/Btn.Outline"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Tes Notifikasi Pengingat" />
+
+            <Button
+                android:id="@+id/btnNotifSettings"
+                style="@style/Btn.Outline"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Pengaturan Notifikasi" />
+
+            <Button
+                android:id="@+id/btnExact"
+                style="@style/Btn.Outline"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Izinkan Alarm Tepat Waktu"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/btnLogout"
+                style="@style/Btn.Outline"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Keluar"
+                android:textColor="@color/danger"
+                app:icon="@drawable/ic_logout"
+                app:iconTint="@color/danger"
+                app:strokeColor="@color/danger"
+                xmlns:app="http://schemas.android.com/apk/res-auto" />
+        </LinearLayout>
+    </ScrollView>
+</com.oatime.app.MaxWidthLinearLayout>
